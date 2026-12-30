@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Consistency.AI — Master Python in 12 weeks (Days 1–84), transition into Data Structures & Algorithms from Week 13, and build daily coding discipline.">
+    <title>Consistency.AI | Learn. Practice. Achieve.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="#" class="logo">
+            <span class="logo-dot" aria-hidden="true"></span>
+            Consistency<span>.AI</span>
+        </a>
+
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu"
+            aria-expanded="false" aria-controls="navLinks">
+            ☰
+        </button>
+
+ <div class="nav-links" id="navLinks">
+  <a href="#guidance">Guidance</a>
+  <a href="#roadmap">Python Roadmap</a>
+  <a href="#rhythm">Study Plan</a>
+  <a href="#quiz">Quiz</a>
+  <a href="#faq">FAQ</a>
+  <a href="#signup" class="btn btn-sm">Start Learning</a>
+ </div>
+</nav>
+
+    <main id="main-content">
+
+<!-- HERO SECTION -->
+<header class="hero">
+ <div class="hero-grid">
+  <div class="hero-content">
+   <div class="tag">🚀 Built for Beginners · Days 1–84 + Week 13+ DSA</div>
+
+                    <h1>
+                        Learn Today.<br>
+                        Practice Daily.<br>
+                        <span class="falling-line" id="fallingHeadline" aria-label="Achieve More.">Achieve More.</span>
+                    </h1>
+
+                    <p class="hero-pitch">
+                        Master Python from Day 1 to Day 84, transition seamlessly into Data Structures &amp; Algorithms
+                        from Week 13, and build unstoppable daily coding discipline.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#signup" class="btn">Join the course →</a>
+                        <a href="#roadmap" class="btn btn-outline">Explore 12-Week Roadmap</a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric-pill">
+                            <strong>12 Weeks</strong>
+                            <span>Python (Days 1–84)</span>
+                        </div>
+                        <div class="metric-pill">
+                            <strong>Week 13+</strong>
+                            <span>DSA Mastery</span>
+                        </div>
+                        <div class="metric-pill">
+                            <strong>7 Days</strong>
+                            <span>Structured Rhythm</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MOTIVATION VS DISCIPLINE ROLLING BALL ANIMATION -->
+                <div class="hero-stage">
+                    <div class="motion-stage-card" aria-label="Animated visual comparing Motivation versus Discipline">
+                        <div class="motion-stage-header">
+                            <span>Visual Metaphor · <strong>Why Consistency Wins</strong></span>
+                            <span>Days 1 → 84</span>
+                        </div>
+
+                        <canvas class="discipline-canvas" id="disciplineCanvas"></canvas>
+
+                        <div class="motion-controls">
+                            <div class="motion-progress-bar" aria-hidden="true">
+                                <div class="motion-progress-fill" id="motionProgressFill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- BRAIN WAVES OF CONSISTENCY & BEGINNER CODING QUOTES -->
+        <section class="brain-quote-section" aria-label="Coding consistency brain wave quotes">
+            <div class="brain-quote-grid">
+                <div class="brain-visual-box" aria-hidden="true">
+                    <canvas class="brain-canvas" id="brainWaveCanvas"></canvas>
+                    <svg class="brain-svg-frame" viewBox="0 0 240 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M88 30C64 26 42 42 36 65C22 72 16 90 22 108C18 126 30 144 50 148C56 164 76 172 96 164C104 176 116 178 120 178C124 178 136 176 144 164C164 172 184 164 190 148C210 144 222 126 218 108C224 90 218 72 204 65C198 42 176 26 152 30C140 18 100 18 88 30Z"
+                              stroke="#4FB3F0" stroke-width="3" fill="rgba(37, 99, 235, 0.08)"/>
+                        <path d="M120 26V174" stroke="rgba(79, 179, 240, 0.45)" stroke-width="2" stroke-dasharray="5 5"/>
+                        <path d="M62 66C76 62 84 74 96 70" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M178 66C164 62 156 74 144 70" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M52 114C68 106 82 120 98 112" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M188 114C172 106 158 120 142 112" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="84" cy="54" r="3.5" fill="#4FB3F0"/>
+                        <circle cx="156" cy="54" r="3.5" fill="#4FB3F0"/>
+                        <circle cx="68" cy="108" r="3.5" fill="#5EEAD4"/>
+                        <circle cx="172" cy="108" r="3.5" fill="#5EEAD4"/>
+                        <circle cx="120" cy="96" r="4.5" fill="#A5F3FC"/>
+                    </svg>
+                </div>
+
+                <div class="brain-quote-stage">
+                    <span class="brain-wave-pill">🧠 Neural Consistency Waves · Coding Mindset</span>
+                    <div class="wave-quote-viewport" aria-live="polite">
+                        <h2 class="wave-quote-text" id="quote">"Write one line of Python every day—your brain rewires through repetition."</h2>
+                    </div>
+                    <div class="brain-quote-footer">
+                        <p class="brain-quote-author" id="quoteTag">— Consistency.AI · Beginner Rule #1</p>
+                        <div class="brain-quote-dots" id="brainQuoteDots" role="tablist" aria-label="Select coding consistency quote"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ANIMATED HUMAN CONVERSATION UNDER GUIDANCE & CONSISTENCY -->
+        <section class="dialogue-section reveal" id="guidance">
+            <div class="container">
+                <div class="heading">
+                    <span class="label">GUIDANCE &amp; CONSISTENCY</span>
+                    <h2>Real Talk: How Mentorship Keeps Beginners Consistent</h2>
+                    <p>Watch a real conversation between a first-time learner and a Consistency.AI mentor on turning daily guidance into unstoppable coding habits.</p>
+                </div>
+
+                <div class="dialogue-stage">
+                    <div class="dialogue-topbar">
+                        <div class="dialogue-status">
+                            <span class="live-dot" aria-hidden="true"></span>
+                            <span id="dialogueTurnLabel">Live Mentor Chat · Line 1 of 6</span>
+                        </div>
+
+                        <div class="dialogue-controls">
+                            <button type="button" class="btn btn-sm" id="dialogueNextBtn">Next Message →</button>
+                            <button type="button" class="btn btn-outline btn-sm" id="dialogueReplayBtn">↻ Replay</button>
+                        </div>
+                    </div>
+
+                    <div class="dialogue-arena">
+                        <!-- SPEAKER 1: ANANYA (BEGINNER) -->
+                        <aside class="speaker-card speaker-learner speaking" id="speakerLearner">
+                            <div class="speaker-avatar-wrap">
+                                <span class="speaker-ring" aria-hidden="true"></span>
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=320&q=80"
+                                    alt="Ananya, a beginner student asking about coding consistency" loading="lazy">
+                            </div>
+                            <div>
+                                <h3>Ananya</h3>
+                                <span class="speaker-role">Day-1 Beginner</span>
+                                <div class="voice-waves" aria-hidden="true">
+                                    <span></span><span></span><span></span><span></span><span></span>
+                                </div>
+                            </div>
+                        </aside>
+
+                        <!-- ANIMATED CONVERSATION FEED -->
+                        <div class="chat-stream" id="chatStream" aria-live="polite" aria-label="Animated conversation between beginner and mentor"></div>
+
+                        <!-- SPEAKER 2: VIKRAM (MENTOR) -->
+                        <aside class="speaker-card speaker-mentor" id="speakerMentor">
+                            <div class="speaker-avatar-wrap">
+                                <span class="speaker-ring" aria-hidden="true"></span>
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=320&q=80"
+                                    alt="Vikram, Consistency.AI coding mentor explaining daily discipline" loading="lazy">
+                            </div>
+                            <div>
+                                <h3>Vikram</h3>
+                                <span class="speaker-role">Python &amp; DSA Mentor</span>
+                                <div class="voice-waves" aria-hidden="true">
+                                    <span></span><span></span><span></span><span></span><span></span>
+                                </div>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REAL-WORLD EXPERIENCE GALLERY -->
+        <section class="gallery-section reveal" id="gallery">
+            <div class="container">
+                <div class="heading">
+                    <span class="label">REAL-WORLD LEARNING ATMOSPHERE</span>
+                    <h2>See Yourself Coding Every Day</h2>
+                    <p>Slide through the real-world habits that transform hesitant beginners into confident problem
+                        solvers.</p>
+                </div>
+
+                <div class="slider-shell">
+                    <div class="slider" aria-roledescription="carousel" aria-label="Course experience highlights">
+                        <div class="slides" id="slides">
+                            <div class="slide">
+                                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85"
+                                    alt="Focused student practicing coding on a laptop" loading="lazy">
+                                <div class="slide-caption">
+                                    <h3>Mon–Fri: Daily Guided Practice</h3>
+                                    <p>Build a rock-solid habit—one concept and one set of problems each day.</p>
+                                </div>
+                            </div>
+
+                            <div class="slide">
+                                <img src="https://images.unsplash.com/photo-1573166826272-5acd0ef8f650?auto=format&fit=crop&w=1200&q=85"
+                                    alt="Developers practicing a technical interview in front of a whiteboard"
+                                    loading="lazy">
+                                <div class="slide-caption">
+                                    <h3>Saturday: Real Interview Simulation</h3>
+                                    <p>Explain your logic clearly out loud so real tech interviews feel familiar.</p>
+                                </div>
+                            </div>
+
+                            <div class="slide">
+                                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=85"
+                                    alt="Beginner learners collaborating around laptops" loading="lazy">
+                                <div class="slide-caption">
+                                    <h3>Supportive Beginner Community</h3>
+                                    <p>Learn alongside peers, ask syntax questions freely, and celebrate milestones.</p>
+                                </div>
+                            </div>
+
+                            <div class="slide">
+                                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=85"
+                                    alt="Team solving aptitude and analytical challenges together" loading="lazy">
+                                <div class="slide-caption">
+                                    <h3>Sunday: Aptitude &amp; Analytical Edge</h3>
+                                    <p>Sharpen quantitative speed and reasoning for campus &amp; company assessments.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slider-controls">
+                        <button type="button" class="slider-btn" id="prevSlide" aria-label="Previous slide">‹</button>
+                        <div class="dots" id="dots" role="tablist" aria-label="Slide pagination"></div>
+                        <button type="button" class="slider-btn" id="nextSlide" aria-label="Next slide">›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 12-WEEK PYTHON + WEEK 13+ DSA CURRICULUM -->
+        <section class="roadmap reveal" id="roadmap">
+            <div class="container">
+                <div class="heading">
+                    <span class="label">STRUCTURED CURRICULUM</span>
+                    <h2>Master Python, Then Advance To DSA</h2>
+                    <p>Every week features a real-world topic photo. Hover to tilt, or click <strong>"Flip to
+                            Code"</strong> on any card to rotate it and run beginner-friendly Python syntax right here!
+                    </p>
+                </div>
+
+                <div class="roadmap-toolbar">
+                    <div class="roadmap-intro-text">
+                        <h3>🐍 Python Mastery Block · Days 1–84</h3>
+                        <p>Flip cards to test live syntax &amp; mark weeks explored to track your beginner momentum.</p>
+                    </div>
+
+                    <div class="progress-widget">
+                        <div class="progress-label">
+                            <span>Your Explored Progress</span>
+                            <span id="weeksProgressText">0 / 12 Weeks</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" id="weeksProgressFill"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="phase-filters" role="group" aria-label="Filter curriculum weeks by phase">
+                    <button type="button" class="filter-btn active" data-filter="all">All 12 Weeks</button>
+                    <button type="button" class="filter-btn" data-filter="phase1">Weeks 1–4: Core Basics</button>
+                    <button type="button" class="filter-btn" data-filter="phase2">Weeks 5–8: Structures &amp;
+                        OOP</button>
+                    <button type="button" class="filter-btn" data-filter="phase3">Weeks 9–12: Pro &amp;
+                        Assessment</button>
+                </div>
+
+                <!-- 12 WEEK CARDS -->
+                <div class="weeks-grid" id="weeksGrid">
+
+                    <!-- WEEK 1 -->
+                    <article class="week-card" data-phase="phase1" data-week="1">
+                        <div class="week-stage">
+                            <div class="week-stage-inner">
+                                <div class="stage-face stage-front">
+                                    <span class="week-badge-top">WEEK 01 · DAYS 01–07</span>
+                                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80"
+                                        alt="Beginner laptop ready for first Python program setup" loading="lazy">
+                                    <span class="stage-caption">Python Setup &amp; Variables</span>
+                                    <button type="button" class="flip-trigger"
+                                        aria-label="Flip Week 1 card to preview Python code">↻ Flip to Code</button>
+                                </div>
+                                <div class="stage-face stage-back">
+                                    <div class="code-head"><span>week_01.py</span><span>Beginner Lab</span></div>
+                                    <pre><code>name = "Learner"
+day = 1
+print(f"Welcome {name}, Day {day}!")</code></pre>
+                                    <div class="mini-output" id="out-1">Click Run to test</div>
+                                    <div class="code-actions">
+                                        <button type="button" class="run-mini-btn" data-week-run="1">▶ Run</button>
+                                        <button type="button" class="back-photo-btn">↺ Photo</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="week-body">
+                            <h3>Python Introduction</h3>
+                            <p>Set up your IDE cleanly and write your very first interactive Python scripts.</p>
+                            <details>
+                                <summary>Explore Week 1 topics</summary>
+                                <ul>
+                                    <li>Introduction to Python &amp; IDE setup</li>
+                                    <li>Variables &amp; core data types</li>
+                                    <li>Input and output formatting</li>
+                                    <li>First beginner console programs</li>
+                                </ul>
+                            </details>
+                            <div class="week-footer">
+                                <span class="day-range">DAYS 01–07</span>
+                                <button type="button" class="complete-toggle" data-complete="1">Mark Explored</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- WEEK 2 -->
+                    <article class="week-card" data-phase="phase1" data-week="2">
+                        <div class="week-stage">
+                            <div class="week-stage-inner">
+                                <div class="stage-face stage-front">
+                                    <span class="week-badge-top">WEEK 02 · DAYS 08–14</span>
+                                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=80"
+                                        alt="Conditional logic and operators highlighted on code editor" loading="lazy">
+                                    <span class="stage-caption">Operators &amp; Decision Logic</span>
+                                    <button type="button" class="flip-trigger"
+                                        aria-label="Flip Week 2 card to preview Python code">↻ Flip to Code</button>
+                                </div>
+                                <div class="stage-face stage-back">
+                                    <div class="code-head"><span>week_02.py</span><span>Conditions</span></div>
+                                    <pre><code>practice_mins = 45
+if practice_mins >= 30:
+    print("Daily goal achieved!")</code></pre>
+                                    <div class="mini-output" id="out-2">Click Run to test</div>
+                                    <div class="code-actions">
+                                        <button type="button" class="run-mini-btn" data-week-run="2">▶ Run</button>
+                                        <button type="button" class="back-photo-btn">↺ Photo</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="week-body">
+                            <h3>Operators &amp; Conditions</h3>
+                            <p>Teach your programs how to compare values and make real-world decisions.</p>
+                            <details>
+                                <summary>Explore Week 2 topics</summary>
+                                <ul>
+                                    <li>Arithmetic &amp; comparison operators</li>
+                                    <li>Logical operators (and, or, not)</li>
+                                    <li>if, elif, and else branching</li>
+                                    <li>Nested decision challenges</li>
+                                </ul>
+                            </details>
+                            <div class="week-footer">
+                                <span class="day-range">DAYS 08–14</span>
+                                <button type="button" class="complete-toggle" data-complete="2">Mark Explored</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- WEEK 3 -->
+                    <article class="week-card" data-phase="phase1" data-week="3">
+                        <div class="week-stage">
+                            <div class="week-stage-inner">
+                                <div class="stage-face stage-front">
+                                    <span class="week-badge-top">WEEK 03 · DAYS 15–21</span>
+                                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=700&q=80"
+                                        alt="Iterative patterns and digital code streams representing loops"
+                                        loading="lazy">
+                                    <span class="stage-caption">Loops &amp; Pattern Logic</span>
+                                    <button type="button" class="flip-trigger"
+                                        aria-label="Flip Week 3 card to preview Python code">↻ Flip to Code</button>
+                                </div>
+                                <div class="stage-face stage-back">
+                                    <div class="code-head"><span>week_03.py</span><span>Loops</span></div>
+                                    <pre><code>for step in range(1, 4):
+    print("Step", step, "-> Keep going!")</code></pre>
+                                    <div class="mini-output" id="out-3">Click Run to test</div>
+                                    <div class="code-actions">
+                                        <button type="button" class="run-mini-btn" data-week-run="3">▶ Run</button>
+                                        <button type="button" class="back-photo-btn">↺ Photo</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="week-body">
+                            <h3>Loops &amp; Iterations</h3>
+                            <p>Automate repetitive tasks and build strong logical thinking with pattern problems.</p>
+                            <details>
+                                <summary>Explore Week 3 topics</summary>
+                                <ul>
+                                    <li>for loops &amp; range()</li>
+                                    <li>while loops &amp; loop control</li>
+                                    <li>break and continue statements</li>
+                                    <li>Nested loops &amp; star patterns</li>
+                                </ul>
+                            </details>
+                            <div class="week-footer">
+                                <span class="day-range">DAYS 15–21</span>
+                                <button type="button" class="complete-toggle" data-complete="3">Mark Explored</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- WEEK 4 -->
+                    <article class="week-card" data-phase="phase1" data-week="4">
+                        <div class="week-stage">
+                            <div class="week-stage-inner">
+                                <div class="stage-face stage-front">
+                                    <span class="week-badge-top">WEEK 04 · DAYS 22–28</span>
+                                    <img src="https://images.unsplash.com/photo-1508830524289-0adcbe822b40?auto=format&fit=crop&w=700&q=80"
+                                        alt="Close-up of code and study pens for Python string manipulation"
+                                        loading="lazy">
+                                    <span class="stage-caption">Strings &amp; Slicing</span>
+                                    <button type="button" class="flip-trigger"
+                                        aria-label="Flip Week 4 card to preview Python code">↻ Flip to Code</button>
+                                </div>
+                                <div class="stage-face stage-back">
+                                    <div class="code-head"><span>week_04.py</span><span>Strings</span></div>
+                                    <pre><code>brand = "consistency"
+print(brand.title(), "-> len:", len(brand))</code></pre>
+                                    <div class="mini-output" id="out-4">Click Run to test</div>
+                                    <div class="code-actions">
+                                        <button type="button" class="run-mini-btn" data-week-run="4">▶ Run</button>
+                                        <button type="button" class="back-photo-btn">↺ Photo</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="week-body">
+                            <h3>Strings in Python</h3>
+                            <p>Master indexing, slicing, and text manipulation used in real software apps.</p>
+                            <details>
+                                <summary>Explore Week 4 topics</summary>
+                                <ul>
+                                    <li>String indexing &amp; slicing</li>
+                                    <li>Essential string methods</li>
+                                    <li>f-strings &amp; clean formatting</li>
+                                    <li>Palindrome &amp; text problem solving</li>
+                                </ul>
+                            </details>
+                            <div class="week-footer">
+                                <span class="day-range">DAYS 22–28</span>
+                                <button type="button" class="complete-toggle" data-complete="4">Mark Explored</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- WEEK 5 -->
+                    <article class="week-card" data-phase="phase2" data-week="5">
+                        <div class="week-stage">
+                            <div class="week-stage-inner">
+                                <div class="stage-face stage-front">
+                                    <span class="week-badge-top">WEEK 05 · DAYS 29–35</span>
+                                    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=700&q=80"
+                                        alt="Structured code sequences representing Python lists and tuples"
+                                        loading="lazy">
+                                    <span class="stage-caption">Lists &amp; Tuples</span>
+                                    <button type="button" class="flip-trigger"
+                                        aria-label="Flip Week 5 card to preview Python code">↻ Flip to Code</button>
+                                </div>
+                                <div class="stage-face stage-back">
+                                    <div class="code-head"><span>week_05.py</span><span>Collections</span></div>
+                                    <pre><code>skills = ["Python", "Logic"]
+skills.append("DSA")
+print(skills)</code></pre>
+                                    <div class="mini-output" id="out-5">Click Run to test</div>
+                                    <div class="code-actions">
+                                        <button type="button" class="run-mini-btn" data-week-run="5">▶ Run</button>
+                                        <button type="button" class="back-photo-btn">↺ Photo</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="week-body">
+                            <h3>Lists &amp; Tuples</h3>
+                            <p>Organize sequences of data cleanly and solve array-style beginner challenges.</p>
+                            <details>
+                                <summary>Explore Week 5 topics</summary>
+                                <ul>
+                                    <li>Creating &amp; mutating lists</li>
+                                    <li>List methods &amp; slicing tricks</li>
+                                    <li>Immutable tuples &amp; unpacking</li>
+                                    <li>Collection problem solving</li>
+                                </ul>
+                            </details>
+                            <div class="week-footer">
+                                <span class="day-range">DAYS 29–35</span>
+                                <button type="button" class="complete-toggle" data-complete="5">Mark Explored</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- WEEK 6 -->
+                    <article class="week-card" data-phase="phase2" data-week="6">
+                        <div class="week-stage">
+                            <div class="week-stage-inner">
+                                <div class="stage-face stage-front">
+                                    <span class="week-badge-top">WEEK 06 · DAYS 36–42</span>
+                                    <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=700&q=80"
+                                        alt="Key-value code structures on monitor representing sets and dictionaries"
+                                        loading="lazy">
+                                    <span class="stage-caption">Sets &amp; Dictionaries</span>
+                                    <button type="button" class="flip-trigger"
+                                        aria-label="Flip Week 6 card to preview Python code">↻ Flip to Code</button>
+                                </div>
+                                <div class="stage-face stage-back">
+                                    <div class="code-head"><span>week_06.py</span><span>Key-Value</span></div>
+                                    <pre><code>student = {"track": "Python", "day": 40}
+print(student["track"], "Day", student["day"])</code></pre>
+                                    <div class="mini-output" id="out-6">Click Run to test</div>
+                                    <div class="code-actions">
+                                        <button type="button" class="run-mini-btn" data-week-run="6">▶ Run</button>
+                                        <button type="button" class="back-photo-btn">↺ Photo</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="week-body">
+                            <h3>Sets &amp; Dictionaries</h3>
+                            <p>Store fast key-value lookups and unique sets to write high-efficiency code.</p>
+                            <details>
+                                <summary>Explore Week 6 topics</summary>
+                                <ul>
+                                    <li>Unique values with Sets</li>
+                                    <li>Dictionary keys, values &amp; items</li>
+                                    <li>Frequency counter patterns</li>
+                                    <li>Fast lookup exercises</li>
+                                </ul>
+                            </details>
+                            <div class="week-footer">
+                                <span class="day-range">DAYS 36–42</span>
+                                <button type="button" class="complete-toggle" data-complete="6">Mark Explored</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- WEEK 7 -->
+                    <article class="week-card" data-phase="phase2" data-week="7">
+                        <div class="week-stage">
+                            <div class="week-stage-inner">
+                                <div class="stage-face stage-front">
+                                    <span class="week-badge-top">WEEK 07 · DAYS 43–49</span>
+                                    <img src="https://images.unsplash.com/photo-1618477388954-7852f32655ec?auto=format&fit=crop&w=700&q=80"
+                                        alt="Clean modular developer workstation for Python functions" loading="lazy">
+                                    <span class="stage-caption">Functions &amp; Recursion</span>
+                                    <button type="button" class="flip-trigger"
+                                        aria-label="Flip Week 7 card to preview Python code">↻ Flip to Code</button>
+                                </div>
+                                <div class="stage-face stage-back">
+                                    <div class="code-head"><span>week_07.py</span><span>Functions</span></div>
+                                    <pre><code>def streak_bonus(days):
+    return days * 10
+print("XP:", streak_bonus(45))</code></pre>
+                                    <div class="mini-output" id="out-7">Click Run to test</div>
+                                    <div class="code-actions">
+                                        <button type="button" class="run-mini-btn" data-week-run="7">▶ Run</button>
+                                        <button type="button" class="back-photo-btn">↺ Photo</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="week-body">
+                            <h3>Functions</h3>
+                            <p>Break complex tasks into clean, reusable building blocks and learn recursion basics.</p>
+                            <details>
+                                <summary>Explore Week 7 topics</summary>
+                                <ul>
+                                    <li>Parameters, arguments &amp; return</li>
+                                    <li>Default &amp; keyword arguments</li>
+                                    <li>Lambda expressions</li>
+                                    <li>Introduction to recursion</li>
+                                </ul>
+                            </details>
+                            <div class="week-footer">
+                                <span class="day-range">DAYS 43–49</span>
+                                <button type="button" class="complete-toggle" data-complete="7">Mark Explored</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- WEEK 8 -->
+                    <article class="week-card" data-phase="phase2" data-week="8">
+                        <div class="week-stage">
+                            <div class="week-stage-inner">
+                                <div class="stage-face stage-front">
+                                    <span class="week-badge-top">WEEK 08 · DAYS 50–56</span>
+                                    <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=700&q=80"
+                                        alt="Software engineers mapping object-oriented architecture on whiteboard"
+                                        loading="lazy">
+                                    <span class="stage-caption">Object-Oriented Design</span>
+                                    <button type="button" class="flip-trigger"
+                                        aria-label="Flip Week 8 card to preview Python code">↻ Flip to Code</button>
+                                </div>
+                                <div class="stage-face stage-back">
+                                    <div class="code-head"><span>week_08.py</span><span>OOP Blueprint</span></div>
+                                    <pre><code>class Coder:
+    def __init__(self, goal):
+        self.goal = goal
+print(Coder("Python + DSA").goal)</code></pre>
+                                    <div class="mini-output" id="out-8">Click Run to test</div>
+                                    <div class="code-actions">
+                                        <button type="button" class="run-mini-btn" data-week-run="8">▶ Run</button>
+                                        <button type="button" class="back-photo-btn">↺ Photo</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="week-body">
+                            <h3>Object-Oriented Programming</h3>
+                            <p>Model real-world entities using classes, objects, inheritance, and encapsulation.</p>
+                            <details>
+                                <summary>Explore Week 8 topics</summary>
+                                <ul>
+                                    <li>Classes, objects &amp; __init__</li>
+                                    <li>Inheritance &amp; method overriding</li>
+                                    <li>Polymorphism &amp; encapsulation</li>
+                                    <li>Real-world OOP mini designs</li>
+                                </ul>
+                            </details>
+                            <div class="week-footer">
+                                <span class="day-range">DAYS 50–56</span>
+                                <button type="button" class="complete-toggle" data-complete="8">Mark Explored</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- WEEK 9 -->
+                    <article class="week-card" data-phase="phase3" data-week="9">
+                        <div class="week-stage">
+                            <div class="week-stage-inner">
+                                <div class="stage-face stage-front">
+                                    <span class="week-badge-top">WEEK 09 · DAYS 57–63</span>
+                                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=700&q=80"
+                                        alt="Laptop workspace organizing Python modules and file pipelines"
+                                        loading="lazy">
+                                    <span class="stage-caption">Modules &amp; File I/O</span>
+                                    <button type="button" class="flip-trigger"
+                                        aria-label="Flip Week 9 card to preview Python code">↻ Flip to Code</button>
+                                </div>
+                                <div class="stage-face stage-back">
+                                    <div class="code-head"><span>week_09.py</span><span>Modules</span></div>
+                                    <pre><code>import math
+print("Square root of 84:", round(math.sqrt(84), 2))</code></pre>
+                                    <div class="mini-output" id="out-9">Click Run to test</div>
+                                    <div class="code-actions">
+                                        <button type="button" class="run-mini-btn" data-week-run="9">▶ Run</button>
+                                        <button type="button" class="back-photo-btn">↺ Photo</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="week-body">
+                            <h3>Modules &amp; File Handling</h3>
+                            <p>Organize multi-file projects and read/write persistent files safely.</p>
+                            <details>
+                                <summary>Explore Week 9 topics</summary>
+                                <ul>
+                                    <li>Standard library &amp; custom modules</li>
+                                    <li>Reading &amp; writing text files</li>
+                                    <li>Context managers (with open)</li>
+                                    <li>Structured file utilities</li>
+                                </ul>
+                            </details>
+                            <div class="week-footer">
+                                <span class="day-range">DAYS 57–63</span>
+                                <button type="button" class="complete-toggle" data-complete="9">Mark Explored</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- WEEK 10 -->
+                    <article class="week-card" data-phase="phase3" data-week="10">
+                        <div class="week-stage">
+                            <div class="week-stage-inner">
+                                <div class="stage-face stage-front">
+                                    <span class="week-badge-top">WEEK 10 · DAYS 64–70</span>
+                                    <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=700&q=80"
+                                        alt="Close-up code inspection and debugging on laptop screen" loading="lazy">
+                                    <span class="stage-caption">Error Handling &amp; Debug</span>
+                                    <button type="button" class="flip-trigger"
+                                        aria-label="Flip Week 10 card to preview Python code">↻ Flip to Code</button>
+                                </div>
+                                <div class="stage-face stage-back">
+                                    <div class="code-head"><span>week_10.py</span><span>Exceptions</span></div>
+                                    <pre><code>try:
+    val = int("100")
+    print("Parsed:", val)
+except ValueError:
+    print("Handled safely!")</code></pre>
+                                    <div class="mini-output" id="out-10">Click Run to test</div>
+                                    <div class="code-actions">
+                                        <button type="button" class="run-mini-btn" data-week-run="10">▶ Run</button>
+                                        <button type="button" class="back-photo-btn">↺ Photo</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="week-body">
+                            <h3>Exception Handling</h3>
+                            <p>Debug like a pro and prevent crashes using clean try/except patterns.</p>
+                            <details>
+                                <summary>Explore Week 10 topics</summary>
+                                <ul>
+                                    <li>Syntax vs runtime exceptions</li>
+                                    <li>try, except, else &amp; finally</li>
+                                    <li>Raising custom errors</li>
+                                    <li>Step-by-step debugging skills</li>
+                                </ul>
+                            </details>
+                            <div class="week-footer">
+                                <span class="day-range">DAYS 64–70</span>
+                                <button type="button" class="complete-toggle" data-complete="10">Mark Explored</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- WEEK 11 -->
+                    <article class="week-card" data-phase="phase3" data-week="11">
+                        <div class="week-stage">
+                            <div class="week-stage-inner">
+                                <div class="stage-face stage-front">
+                                    <span class="week-badge-top">WEEK 11 · DAYS 71–77</span>
+                                    <img src="https://images.unsplash.com/photo-1649451844897-8699a1d6d96d?auto=format&fit=crop&w=700&q=80"
+                                        alt="Focused developer workspace practicing Python challenges" loading="lazy">
+                                    <span class="stage-caption">Pythonic Mastery</span>
+                                    <button type="button" class="flip-trigger"
+                                        aria-label="Flip Week 11 card to preview Python code">↻ Flip to Code</button>
+                                </div>
+                                <div class="stage-face stage-back">
+                                    <div class="code-head"><span>week_11.py</span><span>Comprehensions</span></div>
+                                    <pre><code>squares = [n * n for n in range(1, 5)]
+print("Squares:", squares)</code></pre>
+                                    <div class="mini-output" id="out-11">Click Run to test</div>
+                                    <div class="code-actions">
+                                        <button type="button" class="run-mini-btn" data-week-run="11">▶ Run</button>
+                                        <button type="button" class="back-photo-btn">↺ Photo</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="week-body">
+                            <h3>Advanced Python Practice</h3>
+                            <p>Write concise, Pythonic solutions with comprehensions, iterators, and generators.</p>
+                            <details>
+                                <summary>Explore Week 11 topics</summary>
+                                <ul>
+                                    <li>List &amp; dictionary comprehensions</li>
+                                    <li>Iterators and generators (yield)</li>
+                                    <li>map, filter, zip &amp; enumerate</li>
+                                    <li>Timed coding challenge sets</li>
+                                </ul>
+                            </details>
+                            <div class="week-footer">
+                                <span class="day-range">DAYS 71–77</span>
+                                <button type="button" class="complete-toggle" data-complete="11">Mark Explored</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- WEEK 12 -->
+                    <article class="week-card" data-phase="phase3" data-week="12">
+                        <div class="week-stage">
+                            <div class="week-stage-inner">
+                                <div class="stage-face stage-front">
+                                    <span class="week-badge-top">WEEK 12 · DAYS 78–84</span>
+                                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=80"
+                                        alt="Developer reviewing checklist and assessment progress on laptop"
+                                        loading="lazy">
+                                    <span class="stage-caption">Day 84 Evaluation</span>
+                                    <button type="button" class="flip-trigger"
+                                        aria-label="Flip Week 12 card to preview Python code">↻ Flip to Code</button>
+                                </div>
+                                <div class="stage-face stage-back">
+                                    <div class="code-head"><span>week_12.py</span><span>Graduation Check</span></div>
+                                    <pre><code>days_done = 84
+print("Python Block:", days_done == 84, "-> Next: DSA!")</code></pre>
+                                    <div class="mini-output" id="out-12">Click Run to test</div>
+                                    <div class="code-actions">
+                                        <button type="button" class="run-mini-btn" data-week-run="12">▶ Run</button>
+                                        <button type="button" class="back-photo-btn">↺ Photo</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="week-body">
+                            <h3>Revision &amp; Final Assessment</h3>
+                            <p>Consolidate all 84 days of Python through mock evaluations and mini projects.</p>
+                            <details>
+                                <summary>Explore Week 12 topics</summary>
+                                <ul>
+                                    <li>Full 12-week concept revision</li>
+                                    <li>End-to-end mini coding tasks</li>
+                                    <li>Mock coding evaluation</li>
+                                    <li>DSA readiness checkpoint</li>
+                                </ul>
+                            </details>
+                            <div class="week-footer">
+                                <span class="day-range">DAYS 78–84</span>
+                                <button type="button" class="complete-toggle" data-complete="12">Mark Explored</button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- DSA WEEK 13+ BLOCK -->
+                <div class="dsa-card">
+                    <div>
+                        <span class="tag">WEEK 13 ONWARDS · NEXT MILESTONE</span>
+                        <h2>Master Data Structures &amp; Algorithms 🚀</h2>
+                        <p>
+                            Once your 12-week Python foundation (Days 1–84) is rock-solid, Week 13 launches you into
+                            DSA. Click any topic below to preview what you will conquer.
+                        </p>
+
+                        <div class="dsa-tags" role="group" aria-label="DSA topic previews">
+                            <button type="button" class="dsa-tag-btn active" data-dsa="Arrays">Arrays</button>
+                            <button type="button" class="dsa-tag-btn" data-dsa="Strings">Strings</button>
+                            <button type="button" class="dsa-tag-btn" data-dsa="Searching">Searching</button>
+                            <button type="button" class="dsa-tag-btn" data-dsa="Sorting">Sorting</button>
+                            <button type="button" class="dsa-tag-btn" data-dsa="Linked Lists">Linked Lists</button>
+                            <button type="button" class="dsa-tag-btn" data-dsa="Stacks &amp; Queues">Stacks &amp;
+                                Queues</button>
+                            <button type="button" class="dsa-tag-btn" data-dsa="Trees &amp; Graphs">Trees &amp;
+                                Graphs</button>
+                            <button type="button" class="dsa-tag-btn" data-dsa="Complexity">Time Complexity</button>
+                        </div>
+
+                        <div class="dsa-info-box" id="dsaInfoBox" aria-live="polite">
+                            <strong>Arrays:</strong> Learn two-pointer techniques, sliding windows, and prefix sums used
+                            in 40% of entry-level coding interviews.
+                        </div>
+                    </div>
+
+                    <div class="dsa-photo-wrap">
+                        <img src="https://images.unsplash.com/photo-1581091877018-dac6a371d50f?auto=format&fit=crop&w=900&q=85"
+                            alt="Engineers analyzing algorithm diagrams on a whiteboard" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WEEKLY LEARNING RHYTHM (FULL-MONTH & FULL-YEAR INTERACTIVE STUDY PLAN) -->
+        <section class="rhythm-section reveal" id="rhythm">
+            <div class="container">
+                <div class="heading">
+                    <span class="label">YOUR 365-DAY STUDY PLANNER</span>
+                    <h2>Interactive Weekly, Monthly &amp; Full-Year Rhythm</h2>
+                    <p>Plan and check off <strong>every single day in any month across the entire year</strong>—Mon–Fri Python &amp; DSA learning, Saturday Interview Day, and Sunday Aptitude.</p>
+                </div>
+
+                <div class="planner-app">
+                    <!-- Top SaaS Header -->
+                    <div class="planner-topbar">
+                        <div class="planner-brand">
+                            <span class="planner-brand-icon" aria-hidden="true">📅</span>
+                            <span>Consistency.AI · Full-Year Study Plan</span>
+                        </div>
+
+                        <div class="planner-nav-tabs" role="tablist" aria-label="Study plan views">
+                            <button type="button" class="planner-tab active" data-view="week" role="tab" aria-selected="true">Week Schedule</button>
+                            <button type="button" class="planner-tab" data-view="month" role="tab" aria-selected="false">Full Month</button>
+                            <button type="button" class="planner-tab" data-view="year" role="tab" aria-selected="false">Year Overview</button>
+                        </div>
+
+                        <div class="planner-top-actions">
+                            <span class="year-stat-pill" id="yearTotalBadge">🗓️ Year: 0 / 365 Done</span>
+                            <span class="streak-badge" id="streakBadge" aria-live="polite">🔥 Streak: 0 Days</span>
+                            <button type="button" class="btn btn-sm" id="topMarkDoneBtn">+ Mark Done</button>
+                        </div>
+                    </div>
+
+                    <!-- 2-Column Large Interactive Workspace -->
+                    <div class="planner-body">
+                        <!-- Left Sidebar: Full Month Mini-Calendar + Tracks + Daily Task Checklist -->
+                        <aside class="planner-sidebar">
+                            <div class="mini-cal-card">
+                                <div class="mini-cal-head">
+                                    <span id="miniCalLabel">Dec 2026</span>
+                                    <div class="mini-cal-nav">
+                                        <button type="button" class="mini-nav-btn" id="miniPrevMonth" aria-label="Previous month">‹</button>
+                                        <button type="button" class="mini-nav-btn" id="miniNextMonth" aria-label="Next month">›</button>
+                                    </div>
+                                </div>
+                                <div class="mini-cal-grid" id="miniCalGrid"></div>
+                            </div>
+
+                            <div class="tracks-card">
+                                <h4>Filter Study Tracks</h4>
+                                <button type="button" class="track-filter-btn active" data-track-filter="all">
+                                    <span class="track-dot" style="background:var(--blue);">✓</span>
+                                    <span>All Daily Sessions</span>
+                                </button>
+                                <button type="button" class="track-filter-btn" data-track-filter="concept">
+                                    <span class="track-dot dot-violet">✓</span>
+                                    <span>Mon–Fri · Learn Concepts</span>
+                                </button>
+                                <button type="button" class="track-filter-btn" data-track-filter="practice">
+                                    <span class="track-dot dot-sky">✓</span>
+                                    <span>Practice &amp; Sat Interview</span>
+                                </button>
+                                <button type="button" class="track-filter-btn" data-track-filter="aptitude">
+                                    <span class="track-dot dot-green">✓</span>
+                                    <span>Labs &amp; Sun Aptitude</span>
+                                </button>
+                            </div>
+
+                            <!-- Interactive Checklist for the Active Date -->
+                            <div class="day-inspector-card">
+                                <div class="day-inspector-head">
+                                    <span class="day-inspector-badge" id="inspectorBadge">Mon · Python &amp; DSA</span>
+                                </div>
+                                <h4 id="inspectorDateTitle">December 30, 2026</h4>
+                                <p class="day-inspector-sub" id="inspectorTopicSub">Check off today's mini-tasks or mark the entire day green:</p>
+                                <div class="day-task-list" id="dayTaskList"></div>
+                                <button type="button" class="sidebar-done-btn" id="sidebarDoneBtn">✓ Mark Day Complete</button>
+                            </div>
+                        </aside>
+
+                        <!-- Right Main Calendar Workspace -->
+                        <div class="planner-main">
+                            <div class="planner-main-head">
+                                <div class="planner-date-title">
+                                    <h3 id="plannerRangeTitle">December 28 – January 3, 2027</h3>
+                                    <button type="button" class="nav-arrow-btn" id="prevPeriodBtn" aria-label="Previous period">‹</button>
+                                    <button type="button" class="nav-arrow-btn" id="nextPeriodBtn" aria-label="Next period">›</button>
+                                    <button type="button" class="btn btn-outline btn-sm" id="jumpTodayBtn">Today</button>
+                                </div>
+
+                                <div class="planner-head-controls">
+                                    <select class="planner-select" id="monthSelect" aria-label="Select month"></select>
+                                    <select class="planner-select" id="yearSelect" aria-label="Select year"></select>
+                                </div>
+                            </div>
+
+                            <!-- PANEL 1: 7-DAY WEEK TIME SCHEDULE -->
+                            <div class="planner-view-panel active" id="weekViewPanel">
+                                <div class="schedule-scroll">
+                                    <div class="schedule-board" id="scheduleBoard">
+                                        <div class="schedule-days-header" id="scheduleDaysHeader"></div>
+                                        <div class="schedule-grid-body" id="scheduleGridBody"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- PANEL 2: FULL MONTH CALENDAR (ALL 28-31 DAYS) -->
+                            <div class="planner-view-panel" id="monthViewPanel">
+                                <div class="month-full-grid" id="monthFullGrid"></div>
+                            </div>
+
+                            <!-- PANEL 3: FULL YEAR 12-MONTH OVERVIEW -->
+                            <div class="planner-view-panel" id="yearViewPanel">
+                                <div class="year-months-grid" id="yearMonthsGrid"></div>
+                            </div>
+
+                            <!-- Footer: Peer Strip + Custom Daily Study Note Saver -->
+                            <div class="planner-footer">
+                                <div class="peer-stack">
+                                    <div class="avatar-group">
+                                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Learner avatar">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Mentor avatar">
+                                    </div>
+                                    <span id="monthProgressSummary">0 days done this month</span>
+                                </div>
+
+                                <form class="daily-note-form" id="dailyNoteForm">
+                                    <input type="text" class="daily-note-input" id="dailyNoteInput" placeholder="Add your personal goal or note for this date..." aria-label="Personal study note for selected date">
+                                    <button type="submit" class="btn btn-outline btn-sm">Save Note</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE BEGINNER QUIZ SECTION -->
+<section class="quiz-section reveal" id="quiz">
+ <div class="container">
+  <div class="heading">
+   <span class="label">TEST YOUR INSTINCTS</span>
+   <h2>Quick Python &amp; Consistency Quiz</h2>
+   <p>Already thinking like a coder? Answer 6 beginner-friendly questions and get instant feedback with explanations.</p>
+  </div>
+
+  <div class="quiz-card">
+   <div id="quizBody">
+    <div class="quiz-top">
+     <span class="quiz-topic-badge" id="quizTopicBadge">Question 1 of 6 · Python Basics</span>
+     <span class="quiz-score-pill">Score: <strong id="quizScoreText">0 / 6</strong></span>
+    </div>
+
+    <div class="quiz-progress-track" aria-hidden="true">
+     <div class="quiz-progress-fill" id="quizProgressFill"></div>
+    </div>
+
+    <h3 class="quiz-question" id="quizQuestionText"></h3>
+    <pre class="quiz-code" id="quizCodeBlock" hidden><code></code></pre>
+
+    <div class="quiz-options" id="quizOptions" role="group" aria-label="Quiz answer choices"></div>
+
+    <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
+
+    <div class="quiz-actions">
+     <span class="day-range" id="quizHintLabel">Pick an option to check your understanding</span>
+     <button type="button" class="btn btn-sm" id="quizNextBtn" hidden>Next Question →</button>
+    </div>
+   </div>
+
+   <div class="quiz-summary" id="quizSummary" aria-live="polite">
+    <div class="quiz-medal" id="quizMedal">🏆</div>
+    <h3 id="quizResultTitle">Great Effort!</h3>
+    <p id="quizResultMsg"></p>
+    <div class="quiz-summary-actions">
+     <button type="button" class="btn btn-outline btn-sm" id="quizRetryBtn">Retake Quiz ↻</button>
+     <a href="#signup" class="btn btn-sm">Join Consistency.AI →</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+        <!-- FAQ SECTION -->
+        <section class="faq-section reveal" id="faq">
+            <div class="container">
+                <div class="heading">
+                    <span class="label">QUESTIONS ANSWERED</span>
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Everything beginners ask before taking Day 1.</p>
+                </div>
+
+                <div class="faq-box">
+                    <details class="faq-item">
+                        <summary>
+                            <span>Can absolute beginners with zero coding experience join?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            Yes! Week 1 starts from installing Python, understanding variables, and writing your very
+                            first lines of code. Every concept builds step by step.
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span>How is the course structured across Python and DSA?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            The first 12 weeks (Days 1–84) are dedicated entirely to Python mastery. From Week 13
+                            onward, you transition into Data Structures and Algorithms (Arrays, Linked Lists, Stacks,
+                            Queues, Trees, and problem-solving patterns).
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span>What is the weekly rhythm from Monday to Sunday?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            Monday through Friday focus on learning new concepts and daily coding practice. Saturday is
+                            Interview Day (mock interviews &amp; communication), and Sunday is dedicated to Aptitude
+                            &amp; reasoning drills.
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span>How much time do I need to dedicate each day?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            45 to 90 minutes of consistent daily practice is ideal. The program is designed around daily
+                            discipline so small efforts compound over 84 days and beyond.
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>
+                            <span>Do I need prior math or computer science knowledge for DSA?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-answer">
+                            No prior CS degree is needed. By completing the 12-week Python block and Sunday aptitude
+                            sessions first, you naturally build the logic required for Week 13+ DSA.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- SIGN-UP SECTION -->
+        <section class="signup-section reveal" id="signup">
+            <div class="container">
+                <div class="signup-box">
+                    <h2>Join Consistency.AI ✨</h2>
+                    <p class="signup-lead">Reserve your seat for the next 12-week Python + Week 13+ DSA cohort.</p>
+
+                    <form id="registerForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="e.g., Aarav Sharma"
+                                autocomplete="name" aria-describedby="nameError" required>
+                            <span class="error-msg" id="nameError" role="alert"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="e.g., aarav@example.com"
+                                autocomplete="email" aria-describedby="emailError" required>
+                            <span class="error-msg" id="emailError" role="alert"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number (10 digits)</label>
+                            <input type="tel" id="phone" name="phone" placeholder="e.g., 9876543210" autocomplete="tel"
+                                inputmode="numeric" maxlength="14" aria-describedby="phoneError" required>
+                            <span class="error-msg" id="phoneError" role="alert"></span>
+                        </div>
+
+                        <button type="submit" class="btn signup-submit">Join the course →</button>
+
+                        <div class="success-banner" id="successBanner" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="logo">Consistency<span>.AI</span></div>
+        <p>12-Week Python (Days 1–84) · Week 13+ DSA · Mon–Fri Practice · Sat Interview · Sun Aptitude</p>
+        <p>© 2026 Consistency.AI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
